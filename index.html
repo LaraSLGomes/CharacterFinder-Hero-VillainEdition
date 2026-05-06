@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Search Your Character!</h1>
+        <p>Find information about your favorite heroes and villains!</p>
+    </header>
+
+    <div class="search-container">
+        <input type="text" id="heroInput" placeholder="Ex: Batman, Spider-Man, Joker...">
+        <button id="searchButton">Search</button>
+    </div>
+
+    <div class="filter-container">
+    <select id="publisherFilter">
+        <option value="">Filter</option>
+    </select>
+</div>
+    
+    <div id="loader" class="loader"></div>
+    <p id="message"></p>
+
+    <div id="results">
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
